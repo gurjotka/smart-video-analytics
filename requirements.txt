@@ -1,0 +1,12 @@
+opencv-python
+ultralytics
+fastapi
+uvicorn
+kafka-python
+redis
+psycopg2-binary
+sqlalchemy
+python-dotenv
+numpy
+pandas
+pillow

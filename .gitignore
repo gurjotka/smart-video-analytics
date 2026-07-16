@@ -1,0 +1,52 @@
+venv/
+
+__pycache__/
+
+*.pyc
+
+.env
+
+models/
+
+*.db
+
+.idea/
+
+.vscode/
+
+logs/
+
+# Python
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+.venv/
+env/
+
+
+
+
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Model Weights
+*.pt
+
+# Temporary Files
+*.tmp
+
+# Pytest
+.pytest_cache/
+
+
+
+# Coverage
+.coverage
+htmlcov/
+

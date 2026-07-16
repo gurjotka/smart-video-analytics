@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Smart Video Analytics</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+
+        <h1>🛡 Smart Video Analytics Platform</h1>
+
+        <p>Real-Time Multi-Camera Monitoring</p>
+
+    </header>
+
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>👤 People</h3>
+            <h2 id="people">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>🚗 Vehicles</h3>
+            <h2 id="vehicles">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>🎯 Active Tracks</h3>
+            <h2 id="tracks">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>📷 Camera</h3>
+            <h2 id="camera">ONLINE</h2>
+        </div>
+
+    </div>
+
+
+    <div class="table-container">
+
+        <h2>Live Objects</h2>
+
+        <table>
+
+            <thead>
+
+            <tr>
+
+                <th>Track ID</th>
+
+                <th>Object</th>
+
+                <th>Confidence</th>
+
+                <th>Camera</th>
+
+                <th>Status</th>
+
+            </tr>
+
+            </thead>
+
+            <tbody id="trackTable">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <div class="footer">
+
+        Last Updated :
+        <span id="updated"></span>
+
+    </div>
+
+</div>
+
+<script src="/static/app.js"></script>
+
+</body>
+
+</html>
